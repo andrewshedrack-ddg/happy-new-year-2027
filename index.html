@@ -4,326 +4,90 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="Happy New Year 2027 — a message from Andrew Shedrack Anderson. Tech Solutions & Cybersecurity, available for projects, internships and collaborations in 2027." />
+<meta name="description" content="Happy New Year 2027 — with gratitude and best wishes from Andrew Shedrack Anderson. Tech Solutions & Cybersecurity." />
 <link rel="icon" href="data:," />
 <title>Happy New Year 2027 — Andrew Shedrack Anderson</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#081426;
-    --navy-2:#0c1e38;
-    --ink:#f4f1e8;
-    --muted:#b9c2d0;
-    --faint:#8fa0b5;
-    --gold:#c9a45c;
-    --gold-soft:#e3c98f;
-    --teal:#2dd4bf;
-    --line:rgba(201,164,92,.28);
-    --line-soft:rgba(255,255,255,.09);
-    --panel:rgba(255,255,255,.035);
+    --navy:#081426; --navy-2:#0c1e38;
+    --ink:#f4f1e8; --muted:#bcc6d4; --faint:#8fa0b5;
+    --gold:#c9a45c; --gold-soft:#e3c98f;
+    --line:rgba(201,164,92,.30); --line-soft:rgba(255,255,255,.10);
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
   body{
-    margin:0;
+    margin:0; min-height:100svh;
+    display:flex; align-items:center;
     background:
-      radial-gradient(900px 520px at 50% -120px, rgba(45,212,191,.10), transparent 62%),
-      radial-gradient(760px 480px at 85% 18%, rgba(201,164,92,.10), transparent 60%),
-      linear-gradient(180deg, var(--navy-2) 0%, var(--navy) 46%, #060f1e 100%);
+      radial-gradient(820px 460px at 50% -120px, rgba(201,164,92,.12), transparent 62%),
+      linear-gradient(180deg, var(--navy-2) 0%, var(--navy) 52%, #060f1e 100%);
     color:var(--ink);
     font-family:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
     -webkit-font-smoothing:antialiased;
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
   }
   a{color:inherit}
-  .wrap{width:min(760px,100%);margin:0 auto;padding:0 22px}
-
-  /* ---------- Hero / message ---------- */
-  .hero{padding:64px 0 8px;text-align:center}
-  .rule{width:56px;height:1px;background:var(--gold);margin:0 auto 28px;position:relative}
+  .wrap{width:min(640px,100%);margin:0 auto;padding:56px 24px 48px;text-align:center}
+  .rule{width:52px;height:1px;background:var(--gold);margin:0 auto 30px;position:relative}
   .rule::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;background:var(--navy);border:1px solid var(--gold);transform:translate(-50%,-50%) rotate(45deg)}
-  .greeting{
-    font-family:"Cormorant Garamond", Georgia, serif;
-    font-weight:500;
-    font-size:clamp(2.4rem,9vw,4.2rem);
-    line-height:1.05;
-    letter-spacing:.01em;
-    margin:0;
-  }
-  .year{
-    font-family:"Cormorant Garamond", Georgia, serif;
-    font-weight:600;
-    font-size:clamp(4.6rem,20vw,8.5rem);
-    line-height:.95;
-    letter-spacing:.06em;
-    margin:6px 0 0;
-    color:var(--gold-soft);
-  }
-  .message{max-width:620px;margin:34px auto 0;text-align:center}
-  .message p{
-    margin:0 0 18px;
-    font-size:1.075rem;
-    line-height:1.75;
-    color:var(--muted);
-    font-weight:500;
-  }
-  .message p strong{color:var(--ink);font-weight:700}
-  .wishes{
-    display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;
-    margin:26px auto 0;max-width:560px;
-  }
-  .wishes span{
-    font-size:.86rem;font-weight:700;letter-spacing:.04em;
-    color:var(--gold-soft);
-    border:1px solid var(--line);
-    border-radius:999px;
-    padding:8px 16px;
-    background:rgba(201,164,92,.06);
-  }
-
-  /* ---------- Professional section ---------- */
-  .divider{height:1px;background:var(--line-soft);margin:56px 0 0}
-  .pro{padding:52px 0 10px}
-  .pro-head{text-align:center;max-width:620px;margin:0 auto}
-  .pro-head h2{
-    font-family:"Cormorant Garamond", Georgia, serif;
-    font-weight:600;
-    font-size:clamp(1.9rem,7vw,2.7rem);
-    line-height:1.15;
-    margin:0 0 14px;
-  }
-  .pro-head h2 em{font-style:italic;color:var(--gold-soft)}
-  .pro-head p{margin:0;font-size:1.02rem;line-height:1.7;color:var(--muted);font-weight:500}
-  .pro-head p strong{color:var(--ink)}
-
-  .services{margin:40px 0 0;border-top:1px solid var(--line-soft)}
-  .service{
-    display:grid;
-    grid-template-columns:44px 1fr;
-    gap:6px 14px;
-    padding:20px 4px;
-    border-bottom:1px solid var(--line-soft);
-    align-items:start;
-  }
-  .service .num{
-    font-family:"Cormorant Garamond", Georgia, serif;
-    font-size:1.25rem;font-weight:600;color:var(--gold);
-    line-height:1.3;padding-top:1px;
-  }
-  .service h3{margin:0 0 5px;font-size:1.05rem;font-weight:800;letter-spacing:.01em}
-  .service p{margin:0;font-size:.95rem;line-height:1.65;color:var(--muted);font-weight:500}
-
-  .availability{
-    margin:36px 0 0;
-    text-align:center;
-    border:1px solid var(--line);
-    background:var(--panel);
-    border-radius:16px;
-    padding:26px 22px;
-  }
-  .availability .dot{
-    display:inline-block;width:8px;height:8px;border-radius:50%;
-    background:var(--teal);margin-right:9px;vertical-align:2px;
-    box-shadow:0 0 0 4px rgba(45,212,191,.16);
-  }
-  .availability p{margin:0;font-size:1.02rem;line-height:1.65;color:var(--muted);font-weight:600}
-  .availability p strong{color:var(--ink)}
-
-  /* ---------- Contact ---------- */
-  .contact{padding:40px 0 8px;text-align:center}
-  .contact h2{
-    font-family:"Cormorant Garamond", Georgia, serif;
-    font-weight:600;font-size:clamp(1.7rem,6vw,2.2rem);
-    margin:0 0 10px;
-  }
-  .contact > p{margin:0 auto 26px;max-width:520px;color:var(--muted);line-height:1.7;font-weight:500;font-size:.99rem}
-  .actions{display:flex;flex-direction:column;gap:12px;max-width:520px;margin:0 auto}
-  .btn{
-    display:flex;align-items:center;justify-content:center;gap:11px;
-    min-height:56px;padding:14px 20px;border-radius:14px;
-    text-decoration:none;font-weight:800;font-size:1rem;letter-spacing:.01em;
-    transition:transform .15s ease, background .15s ease, border-color .15s ease;
-    word-break:break-word;
-  }
-  .btn:active{transform:scale(.985)}
-  .btn svg{flex:0 0 auto}
-  .btn-primary{background:var(--gold);color:#14100a;border:1px solid var(--gold)}
-  .btn-primary:hover{background:var(--gold-soft)}
-  .btn-ghost{background:transparent;color:var(--ink);border:1px solid rgba(255,255,255,.24)}
-  .btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
-  .btn small{display:block;font-weight:600;font-size:.82rem;opacity:.78;margin-top:2px;letter-spacing:0}
-  .btn .btn-text{text-align:left;line-height:1.3}
-
-  .copy-row{margin-top:14px}
-  .copy-btn{
-    appearance:none;background:none;border:none;cursor:pointer;
-    color:var(--faint);font:inherit;font-size:.88rem;font-weight:700;
-    min-height:44px;padding:10px 16px;text-decoration:underline;
-    text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.25);
-  }
-  .copy-btn:hover{color:var(--gold-soft)}
-  .copy-status{display:block;min-height:1.3em;font-size:.86rem;font-weight:700;color:var(--teal)}
-
-  /* ---------- Signature ---------- */
-  .signoff{padding:48px 0 64px;text-align:center}
-  .signoff .with{margin:0 0 8px;color:var(--faint);font-size:.95rem;font-weight:600;letter-spacing:.02em}
-  .signature{
-    font-family:"Cormorant Garamond", Georgia, serif;
-    font-style:italic;font-weight:600;
-    font-size:clamp(1.9rem,7.5vw,2.6rem);
-    line-height:1.15;margin:0;color:var(--ink);
-  }
-  .role{margin:12px 0 0;color:var(--gold-soft);font-size:.9rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-  .signoff .rule{margin:30px auto 0}
-
-  @media (min-width:640px){
-    .hero{padding-top:88px}
-    .actions{flex-direction:row;max-width:none;justify-content:center}
-    .btn{flex:1;max-width:320px}
-    .service{grid-template-columns:56px 1fr;padding:22px 8px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .btn{transition:none}
-  }
+  h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2.5rem,9vw,4rem);line-height:1.05;margin:0}
+  .year{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(4.4rem,18vw,7.5rem);line-height:.95;letter-spacing:.06em;margin:4px 0 0;color:var(--gold-soft)}
+  .message{max-width:560px;margin:32px auto 0;font-size:1.08rem;line-height:1.8;font-weight:500;color:var(--muted)}
+  .message strong{color:var(--ink);font-weight:700}
+  .divider{height:1px;background:var(--line-soft);margin:44px auto 36px;max-width:480px}
+  .field{margin:0;font-size:.92rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft)}
+  .services{margin:16px auto 0;max-width:520px;font-size:.99rem;line-height:1.75;font-weight:600;color:var(--muted)}
+  .available{margin:14px 0 0;font-size:.95rem;line-height:1.65;color:var(--faint);font-weight:600}
+  .available strong{color:var(--ink)}
+  .portfolio{display:flex;align-items:center;justify-content:center;gap:10px;max-width:420px;min-height:58px;margin:30px auto 0;padding:15px 24px;border-radius:14px;background:var(--gold);border:1px solid var(--gold);color:#14100a;text-decoration:none;font-weight:800;font-size:1.02rem;letter-spacing:.01em;transition:background .15s ease,transform .15s ease}
+  .portfolio:hover{background:var(--gold-soft)}
+  .portfolio:active{transform:scale(.985)}
+  .portfolio svg{flex:0 0 auto}
+  .contact{margin:20px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;font-size:.92rem;font-weight:700}
+  .contact a{color:var(--muted);text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent;word-break:break-all}
+  .contact a:hover{color:var(--gold-soft);border-bottom-color:var(--line)}
+  .contact .sep{color:var(--faint);align-self:center}
+  .signoff{margin-top:42px}
+  .with{margin:0 0 6px;color:var(--faint);font-size:.94rem;font-weight:600}
+  .signature{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(1.8rem,7vw,2.4rem);line-height:1.15;margin:0}
+  @media (min-width:640px){.wrap{padding-top:72px;padding-bottom:64px}}
+  @media (prefers-reduced-motion:reduce){.portfolio{transition:none}}
 </style>
 </head>
 <body>
 <main class="wrap">
+  <div class="rule" aria-hidden="true"></div>
+  <h1>Happy New Year</h1>
+  <p class="year" aria-hidden="true">2027</p>
 
-  <!-- New Year message -->
-  <section class="hero" aria-labelledby="greeting">
-    <div class="rule" aria-hidden="true"></div>
-    <h1 class="greeting" id="greeting">Happy New Year</h1>
-    <p class="year" aria-hidden="true">2027</p>
-
-    <div class="message">
-      <p>As we step into a new year, I want to sincerely thank you for being part of my journey in 2026 — for every conversation, every opportunity, every lesson, and every moment of support along the way. I do not take any of it for granted.</p>
-      <p>May 2027 bring you <strong>good health, lasting peace, steady growth, and well-earned success</strong> in everything you set your heart to. May the doors you have been knocking on finally open, and may your hard work meet the recognition it deserves.</p>
-      <p>I look forward to a year of building, learning, and achieving more — and, where our paths cross, to <strong>working together</strong> and creating something meaningful.</p>
-    </div>
-
-    <div class="wishes" aria-label="Wishes for 2027">
-      <span>Health</span><span>Peace</span><span>Growth</span><span>Success</span><span>Open Doors</span>
-    </div>
-  </section>
+  <p class="message">Thank you for being part of my 2026 — for every conversation, opportunity, lesson, and moment of support. May 2027 bring you <strong>good health, peace, steady growth, and well-earned success</strong>, and may the doors you have been knocking on finally open. I look forward to a year of building and achieving more, together where our paths cross.</p>
 
   <div class="divider" aria-hidden="true"></div>
 
-  <!-- Professional introduction -->
-  <section class="pro" aria-labelledby="pro-heading">
-    <div class="pro-head">
-      <h2 id="pro-heading">Tech Solutions &amp; <em>Cybersecurity</em></h2>
-      <p>I am <strong>Andrew Shedrack Anderson</strong> — a developer and technology enthusiast building practical, secure digital solutions. In 2027, I am putting my skills to work for individuals, businesses, and teams who want technology done properly.</p>
-    </div>
+  <section aria-label="What I do">
+    <p class="field">Tech Solutions &amp; Cybersecurity</p>
+    <p class="services">Web Development &middot; Python Backend &middot; Business Systems &amp; Databases &middot; Cybersecurity &middot; IT Support &middot; AI Solutions</p>
+    <p class="available"><strong>Available in 2027</strong> for projects, internships, and collaborations.</p>
 
-    <div class="services">
-      <div class="service">
-        <span class="num" aria-hidden="true">01</span>
-        <div>
-          <h3>Web Development</h3>
-          <p>Clean, fast, mobile-friendly websites and web applications that present your business professionally and work well on every device.</p>
-        </div>
-      </div>
-      <div class="service">
-        <span class="num" aria-hidden="true">02</span>
-        <div>
-          <h3>Backend Development — Python</h3>
-          <p>Reliable server-side systems and APIs built with Python, designed to be secure, organised, and ready to grow with your needs.</p>
-        </div>
-      </div>
-      <div class="service">
-        <span class="num" aria-hidden="true">03</span>
-        <div>
-          <h3>Business Systems &amp; Databases</h3>
-          <p>Custom systems for records, orders, customers, and daily operations — with well-designed databases that keep your information accurate and easy to find.</p>
-        </div>
-      </div>
-      <div class="service">
-        <span class="num" aria-hidden="true">04</span>
-        <div>
-          <h3>Cybersecurity Awareness &amp; Security Checks</h3>
-          <p>Practical guidance and basic security checks to help you protect your accounts, devices, and business data from common threats.</p>
-        </div>
-      </div>
-      <div class="service">
-        <span class="num" aria-hidden="true">05</span>
-        <div>
-          <h3>IT Support &amp; Digital Solutions</h3>
-          <p>Dependable help with everyday technology for businesses — setup, troubleshooting, and digital tools that make work simpler.</p>
-        </div>
-      </div>
-      <div class="service">
-        <span class="num" aria-hidden="true">06</span>
-        <div>
-          <h3>AI-Powered Solutions</h3>
-          <p>Smart, practical uses of artificial intelligence to automate routine work, serve customers better, and save time.</p>
-        </div>
-      </div>
-    </div>
+    <a class="portfolio" href="https://andrewshedrack-ddg.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+      View My Portfolio
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+    </a>
 
-    <div class="availability">
-      <p><span class="dot" aria-hidden="true"></span><strong>Available in 2027</strong> for projects, internships, and collaborations. If you have an idea to build, a system to improve, or a team that needs an extra pair of capable hands — I would be glad to hear from you.</p>
-    </div>
+    <p class="contact">
+      <a href="mailto:shedrackanderson576@gmail.com">shedrackanderson576@gmail.com</a>
+      <span class="sep" aria-hidden="true">&middot;</span>
+      <a href="https://github.com/andrewshedrack-ddg" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </p>
   </section>
 
-  <!-- Contact -->
-  <section class="contact" aria-labelledby="contact-heading">
-    <h2 id="contact-heading">Let&rsquo;s Build Something in 2027</h2>
-    <p>Reach me by email, or explore my work on GitHub to see what I have been building.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="mailto:shedrackanderson576@gmail.com">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-        <span class="btn-text">Email Me<small>shedrackanderson576@gmail.com</small></span>
-      </a>
-      <a class="btn btn-ghost" href="https://github.com/andrewshedrack-ddg" target="_blank" rel="noopener noreferrer">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
-        <span class="btn-text">View My GitHub<small>github.com/andrewshedrack-ddg</small></span>
-      </a>
-    </div>
-    <div class="copy-row">
-      <button type="button" class="copy-btn" id="copyEmail">Copy email address</button>
-      <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
-    </div>
-  </section>
-
-  <!-- Signature -->
   <footer class="signoff">
-    <p class="with">With gratitude and best wishes for the year ahead,</p>
+    <p class="with">With gratitude and best wishes,</p>
     <p class="signature">Andrew Shedrack Anderson</p>
-    <p class="role">Tech Solutions &middot; Cybersecurity</p>
-    <div class="rule" aria-hidden="true"></div>
   </footer>
-
 </main>
-<script>
-  (function () {
-    var btn = document.getElementById('copyEmail');
-    var status = document.getElementById('copyStatus');
-    var email = 'shedrackanderson576@gmail.com';
-    btn.addEventListener('click', function () {
-      function done() { status.textContent = 'Email address copied.'; }
-      function fallback() {
-        var ta = document.createElement('textarea');
-        ta.value = email;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'absolute';
-        ta.style.left = '-9999px';
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); done(); }
-        catch (e) { status.textContent = email; }
-        document.body.removeChild(ta);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(email).then(done, fallback);
-      } else {
-        fallback();
-      }
-    });
-  })();
-</script>
 </body>
 </html>
